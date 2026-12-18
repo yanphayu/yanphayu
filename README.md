@@ -10,17 +10,6 @@
 
 </div>
 
----
-
-### 👨‍💻 About Me
-
-- 🎓 **Computer Science Student** & **Software Developer** based in Cambodia.
-- 🧑‍🏫 **Coding Instructor** teaching C++ and modern web development.
-- 💻 Passionate about building full-stack web applications, clean UIs, and exploring Linux environments.
-- 🌱 Currently sharpening my skills in full-stack architecture and backend systems.
-
----
-
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
